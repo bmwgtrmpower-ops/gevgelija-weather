@@ -1,20 +1,20 @@
 {
-  "timestamp_utc": "2026-12-04T12:00:46.745290Z",
+  "timestamp_utc": "2026-12-05T11:47:30.014299Z",
   "mesh_stations_count": 40,
   "history_window": "2014-01-01 to 2025-12-31 (12 years, 4380 days)",
   "eval_period": "2025-01-01 to 2025-12-31 (Unseen blind exam)",
-  "overall_mean_mae_celsius": 0.421,
-  "overall_within_1c_percent": 92.6,
+  "overall_mean_mae_celsius": 0.424,
+  "overall_within_1c_percent": 92.4,
   "regional_breakdown": {
     "MK": {
-      "stations_count": 35,
-      "mean_mae_celsius": 0.406,
-      "best_station_mae": 0.05
+      "stations_count": 20,
+      "mean_mae_celsius": 0.412,
+      "best_station_mae": 0.054
     },
     "RS": {
-      "stations_count": 5,
-      "mean_mae_celsius": 0.528,
-      "best_station_mae": 0.255
+      "stations_count": 20,
+      "mean_mae_celsius": 0.436,
+      "best_station_mae": 0.176
     }
   },
   "key_hubs": {
@@ -23,16 +23,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.088,
-        "within_1c": 99.7,
+        "mae": 0.09,
+        "within_1c": 100.0,
         "within_2c": 100.0,
-        "ridge_intercept": 0.13
+        "ridge_intercept": 0.029
       },
       "t_max_eval": {
-        "mae": 0.086,
-        "within_1c": 99.7,
+        "mae": 0.083,
+        "within_1c": 100.0,
         "within_2c": 100.0,
-        "ridge_intercept": 0.001
+        "ridge_intercept": -0.007
       }
     },
     "Skopje": {
@@ -40,52 +40,20 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.323,
-        "within_1c": 97.5,
+        "mae": 0.342,
+        "within_1c": 96.7,
         "within_2c": 99.5,
-        "ridge_intercept": -0.539
+        "ridge_intercept": 0.334
       },
       "t_max_eval": {
-        "mae": 0.623,
-        "within_1c": 82.2,
-        "within_2c": 97.5,
-        "ridge_intercept": -1.303
+        "mae": 0.632,
+        "within_1c": 80.3,
+        "within_2c": 97.0,
+        "ridge_intercept": -0.275
       }
     },
-    "Belgrade": {
-      "name": "Belgrade Vracar Obs",
-      "country": "RS",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.36,
-        "within_1c": 97.3,
-        "within_2c": 99.5,
-        "ridge_intercept": 0.076
-      },
-      "t_max_eval": {
-        "mae": 0.405,
-        "within_1c": 94.2,
-        "within_2c": 99.2,
-        "ridge_intercept": 0.368
-      }
-    },
-    "Nis": {
-      "name": "Nis Fortress",
-      "country": "RS",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.877,
-        "within_1c": 62.7,
-        "within_2c": 93.7,
-        "ridge_intercept": -1.461
-      },
-      "t_max_eval": {
-        "mae": 1.138,
-        "within_1c": 56.4,
-        "within_2c": 84.1,
-        "ridge_intercept": -0.808
-      }
-    },
+    "Belgrade": {},
+    "Nis": {},
     "Thessaloniki": {}
   },
   "all_stations": {
@@ -94,16 +62,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.323,
-        "within_1c": 97.5,
+        "mae": 0.342,
+        "within_1c": 96.7,
         "within_2c": 99.5,
-        "ridge_intercept": -0.539
+        "ridge_intercept": 0.334
       },
       "t_max_eval": {
-        "mae": 0.623,
-        "within_1c": 82.2,
-        "within_2c": 97.5,
-        "ridge_intercept": -1.303
+        "mae": 0.632,
+        "within_1c": 80.3,
+        "within_2c": 97.0,
+        "ridge_intercept": -0.275
       }
     },
     "MK_SKOPJE_AIR": {
@@ -111,16 +79,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.559,
-        "within_1c": 84.7,
-        "within_2c": 99.2,
-        "ridge_intercept": -1.043
+        "mae": 0.607,
+        "within_1c": 80.3,
+        "within_2c": 99.5,
+        "ridge_intercept": 0.401
       },
       "t_max_eval": {
-        "mae": 0.525,
-        "within_1c": 84.4,
+        "mae": 0.535,
+        "within_1c": 84.1,
         "within_2c": 99.7,
-        "ridge_intercept": -0.36
+        "ridge_intercept": -0.041
       }
     },
     "MK_GEVGELIJA": {
@@ -128,16 +96,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.088,
-        "within_1c": 99.7,
+        "mae": 0.09,
+        "within_1c": 100.0,
         "within_2c": 100.0,
-        "ridge_intercept": 0.13
+        "ridge_intercept": 0.029
       },
       "t_max_eval": {
-        "mae": 0.086,
-        "within_1c": 99.7,
+        "mae": 0.083,
+        "within_1c": 100.0,
         "within_2c": 100.0,
-        "ridge_intercept": 0.001
+        "ridge_intercept": -0.007
       }
     },
     "MK_BOGORODICA": {
@@ -145,16 +113,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.05,
+        "mae": 0.054,
         "within_1c": 100.0,
         "within_2c": 100.0,
-        "ridge_intercept": 0.051
+        "ridge_intercept": 0.024
       },
       "t_max_eval": {
-        "mae": 0.084,
-        "within_1c": 99.7,
+        "mae": 0.081,
+        "within_1c": 100.0,
         "within_2c": 100.0,
-        "ridge_intercept": 0.045
+        "ridge_intercept": 0.027
       }
     },
     "MK_BITOLA": {
@@ -162,16 +130,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.509,
-        "within_1c": 87.4,
-        "within_2c": 99.2,
-        "ridge_intercept": 0.263
+        "mae": 0.563,
+        "within_1c": 85.2,
+        "within_2c": 98.6,
+        "ridge_intercept": -0.895
       },
       "t_max_eval": {
-        "mae": 0.832,
-        "within_1c": 71.8,
-        "within_2c": 94.2,
-        "ridge_intercept": 0.574
+        "mae": 0.938,
+        "within_1c": 64.4,
+        "within_2c": 89.0,
+        "ridge_intercept": -1.279
       }
     },
     "MK_OHRID": {
@@ -179,16 +147,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.299,
-        "within_1c": 97.3,
-        "within_2c": 99.2,
-        "ridge_intercept": 0.754
+        "mae": 0.54,
+        "within_1c": 86.8,
+        "within_2c": 98.9,
+        "ridge_intercept": 1.121
       },
       "t_max_eval": {
-        "mae": 0.578,
-        "within_1c": 86.3,
-        "within_2c": 98.9,
-        "ridge_intercept": 0.385
+        "mae": 0.923,
+        "within_1c": 63.6,
+        "within_2c": 94.0,
+        "ridge_intercept": 1.446
       }
     },
     "MK_OHRID_AIR": {
@@ -196,16 +164,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.379,
-        "within_1c": 97.3,
-        "within_2c": 99.2,
-        "ridge_intercept": -1.123
+        "mae": 0.408,
+        "within_1c": 95.6,
+        "within_2c": 99.7,
+        "ridge_intercept": 0.556
       },
       "t_max_eval": {
-        "mae": 0.445,
-        "within_1c": 94.0,
-        "within_2c": 100.0,
-        "ridge_intercept": -0.883
+        "mae": 0.49,
+        "within_1c": 89.9,
+        "within_2c": 99.7,
+        "ridge_intercept": 0.225
       }
     },
     "MK_PRILEP": {
@@ -213,16 +181,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.431,
-        "within_1c": 93.2,
-        "within_2c": 98.9,
-        "ridge_intercept": 0.669
+        "mae": 0.496,
+        "within_1c": 92.1,
+        "within_2c": 99.7,
+        "ridge_intercept": -0.498
       },
       "t_max_eval": {
-        "mae": 0.51,
-        "within_1c": 90.7,
-        "within_2c": 98.1,
-        "ridge_intercept": 0.71
+        "mae": 0.693,
+        "within_1c": 78.1,
+        "within_2c": 97.3,
+        "ridge_intercept": -0.466
       }
     },
     "MK_TETOVO": {
@@ -230,16 +198,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.429,
-        "within_1c": 94.2,
+        "mae": 0.454,
+        "within_1c": 92.9,
         "within_2c": 99.7,
-        "ridge_intercept": -0.584
+        "ridge_intercept": -0.027
       },
       "t_max_eval": {
-        "mae": 0.621,
-        "within_1c": 84.1,
-        "within_2c": 97.3,
-        "ridge_intercept": -2.074
+        "mae": 0.628,
+        "within_1c": 82.2,
+        "within_2c": 97.8,
+        "ridge_intercept": -0.017
       }
     },
     "MK_KUMANOVO": {
@@ -247,16 +215,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.457,
-        "within_1c": 92.1,
-        "within_2c": 98.6,
-        "ridge_intercept": 0.425
+        "mae": 0.434,
+        "within_1c": 92.3,
+        "within_2c": 99.5,
+        "ridge_intercept": 0.175
       },
       "t_max_eval": {
-        "mae": 0.618,
-        "within_1c": 79.7,
-        "within_2c": 98.4,
-        "ridge_intercept": 1.174
+        "mae": 0.494,
+        "within_1c": 86.8,
+        "within_2c": 99.7,
+        "ridge_intercept": 0.529
       }
     },
     "MK_VELES": {
@@ -264,16 +232,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.387,
-        "within_1c": 94.5,
-        "within_2c": 98.4,
-        "ridge_intercept": -0.181
+        "mae": 0.363,
+        "within_1c": 96.4,
+        "within_2c": 98.9,
+        "ridge_intercept": -0.016
       },
       "t_max_eval": {
-        "mae": 0.49,
-        "within_1c": 87.7,
-        "within_2c": 99.5,
-        "ridge_intercept": 0.208
+        "mae": 0.484,
+        "within_1c": 87.1,
+        "within_2c": 99.7,
+        "ridge_intercept": 0.446
       }
     },
     "MK_STRUMICA": {
@@ -281,16 +249,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.588,
-        "within_1c": 85.2,
-        "within_2c": 98.4,
-        "ridge_intercept": 0.583
+        "mae": 0.551,
+        "within_1c": 87.4,
+        "within_2c": 98.1,
+        "ridge_intercept": 0.104
       },
       "t_max_eval": {
-        "mae": 0.409,
-        "within_1c": 93.4,
-        "within_2c": 99.5,
-        "ridge_intercept": -0.026
+        "mae": 0.475,
+        "within_1c": 90.4,
+        "within_2c": 98.9,
+        "ridge_intercept": -0.274
       }
     },
     "MK_KAVADARCI": {
@@ -298,16 +266,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.343,
-        "within_1c": 97.5,
+        "mae": 0.341,
+        "within_1c": 98.1,
         "within_2c": 100.0,
-        "ridge_intercept": 0.082
+        "ridge_intercept": -0.152
       },
       "t_max_eval": {
-        "mae": 0.362,
-        "within_1c": 97.0,
+        "mae": 0.353,
+        "within_1c": 97.3,
         "within_2c": 99.7,
-        "ridge_intercept": -1.455
+        "ridge_intercept": -0.794
       }
     },
     "MK_NEGOTINO": {
@@ -315,16 +283,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.266,
-        "within_1c": 98.6,
+        "mae": 0.258,
+        "within_1c": 98.4,
         "within_2c": 100.0,
-        "ridge_intercept": -0.766
+        "ridge_intercept": 0.037
       },
       "t_max_eval": {
-        "mae": 0.344,
-        "within_1c": 97.3,
+        "mae": 0.334,
+        "within_1c": 97.8,
         "within_2c": 100.0,
-        "ridge_intercept": 0.79
+        "ridge_intercept": 0.225
       }
     },
     "MK_DEMIR_KAPIJA": {
@@ -332,16 +300,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.348,
-        "within_1c": 96.4,
+        "mae": 0.342,
+        "within_1c": 95.9,
         "within_2c": 99.5,
-        "ridge_intercept": 0.942
+        "ridge_intercept": 0.864
       },
       "t_max_eval": {
-        "mae": 0.337,
-        "within_1c": 98.9,
+        "mae": 0.336,
+        "within_1c": 97.3,
         "within_2c": 100.0,
-        "ridge_intercept": 0.297
+        "ridge_intercept": 0.951
       }
     },
     "MK_VALANDOVO": {
@@ -349,16 +317,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.316,
+        "mae": 0.331,
         "within_1c": 98.1,
         "within_2c": 100.0,
-        "ridge_intercept": -0.946
+        "ridge_intercept": -0.277
       },
       "t_max_eval": {
-        "mae": 0.43,
-        "within_1c": 94.2,
+        "mae": 0.456,
+        "within_1c": 93.7,
         "within_2c": 100.0,
-        "ridge_intercept": -0.224
+        "ridge_intercept": 0.151
       }
     },
     "MK_STIP": {
@@ -366,16 +334,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.532,
-        "within_1c": 92.3,
-        "within_2c": 98.6,
-        "ridge_intercept": -1.736
+        "mae": 0.531,
+        "within_1c": 93.7,
+        "within_2c": 97.5,
+        "ridge_intercept": -0.24
       },
       "t_max_eval": {
-        "mae": 0.513,
-        "within_1c": 89.3,
+        "mae": 0.503,
+        "within_1c": 90.7,
         "within_2c": 97.8,
-        "ridge_intercept": -1.12
+        "ridge_intercept": -0.184
       }
     },
     "MK_KOCANI": {
@@ -383,16 +351,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.321,
-        "within_1c": 99.2,
-        "within_2c": 99.7,
-        "ridge_intercept": 0.639
+        "mae": 0.504,
+        "within_1c": 91.0,
+        "within_2c": 98.9,
+        "ridge_intercept": 0.354
       },
       "t_max_eval": {
-        "mae": 0.39,
-        "within_1c": 94.8,
-        "within_2c": 99.2,
-        "ridge_intercept": 0.314
+        "mae": 0.614,
+        "within_1c": 81.6,
+        "within_2c": 97.5,
+        "ridge_intercept": 0.523
       }
     },
     "MK_GOSTIVAR": {
@@ -400,16 +368,16 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.424,
-        "within_1c": 91.5,
-        "within_2c": 98.4,
-        "ridge_intercept": 2.194
+        "mae": 0.52,
+        "within_1c": 87.7,
+        "within_2c": 97.5,
+        "ridge_intercept": 0.339
       },
       "t_max_eval": {
-        "mae": 0.576,
-        "within_1c": 84.1,
-        "within_2c": 96.2,
-        "ridge_intercept": 3.054
+        "mae": 0.808,
+        "within_1c": 71.8,
+        "within_2c": 90.4,
+        "ridge_intercept": 0.51
       }
     },
     "MK_KICEVO": {
@@ -417,356 +385,356 @@
       "country": "MK",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.487,
-        "within_1c": 89.0,
-        "within_2c": 99.2,
-        "ridge_intercept": 2.763
+        "mae": 0.504,
+        "within_1c": 87.1,
+        "within_2c": 100.0,
+        "ridge_intercept": 0.465
       },
       "t_max_eval": {
-        "mae": 0.751,
-        "within_1c": 73.7,
-        "within_2c": 95.9,
-        "ridge_intercept": 2.901
+        "mae": 0.864,
+        "within_1c": 67.7,
+        "within_2c": 93.7,
+        "ridge_intercept": 0.484
       }
     },
-    "MK_STRUGA": {
-      "name": "Struga Drim",
-      "country": "MK",
+    "RS_SMEDEREVO": {
+      "name": "Smederevo",
+      "country": "RS",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.336,
-        "within_1c": 96.4,
-        "within_2c": 99.5,
-        "ridge_intercept": 0.4
+        "mae": 0.408,
+        "within_1c": 91.5,
+        "within_2c": 99.7,
+        "ridge_intercept": -0.059
       },
       "t_max_eval": {
-        "mae": 0.439,
-        "within_1c": 91.8,
-        "within_2c": 99.2,
-        "ridge_intercept": 0.737
+        "mae": 0.503,
+        "within_1c": 86.3,
+        "within_2c": 97.8,
+        "ridge_intercept": 0.132
       }
     },
-    "MK_RADOVIS": {
-      "name": "Radovis",
-      "country": "MK",
+    "RS_POZAREVAC": {
+      "name": "Pozarevac",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.489,
+        "within_1c": 92.1,
+        "within_2c": 98.9,
+        "ridge_intercept": 0.116
+      },
+      "t_max_eval": {
+        "mae": 0.551,
+        "within_1c": 87.1,
+        "within_2c": 98.9,
+        "ridge_intercept": 0.268
+      }
+    },
+    "RS_SOMBOR": {
+      "name": "Sombor Backa",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.488,
+        "within_1c": 88.2,
+        "within_2c": 99.2,
+        "ridge_intercept": 0.454
+      },
+      "t_max_eval": {
+        "mae": 0.776,
+        "within_1c": 73.2,
+        "within_2c": 93.4,
+        "ridge_intercept": 1.127
+      }
+    },
+    "RS_KIKINDA": {
+      "name": "Kikinda",
+      "country": "RS",
       "elevation_m": 0,
       "t_mean_eval": {
         "mae": 0.631,
         "within_1c": 83.6,
-        "within_2c": 99.2,
-        "ridge_intercept": -0.341
+        "within_2c": 98.6,
+        "ridge_intercept": -0.248
       },
       "t_max_eval": {
-        "mae": 0.508,
-        "within_1c": 86.6,
+        "mae": 0.774,
+        "within_1c": 73.2,
+        "within_2c": 93.7,
+        "ridge_intercept": 0.338
+      }
+    },
+    "RS_SREMSKA_MITROVICA": {
+      "name": "Sremska Mitrovica",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.409,
+        "within_1c": 95.1,
         "within_2c": 99.5,
-        "ridge_intercept": 0.436
-      }
-    },
-    "MK_BEROVO": {
-      "name": "Berovo Malesevo",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.554,
-        "within_1c": 90.7,
-        "within_2c": 98.6,
-        "ridge_intercept": 1.476
+        "ridge_intercept": 0.061
       },
       "t_max_eval": {
-        "mae": 0.542,
-        "within_1c": 86.0,
-        "within_2c": 98.9,
-        "ridge_intercept": 0.254
+        "mae": 0.427,
+        "within_1c": 92.6,
+        "within_2c": 99.7,
+        "ridge_intercept": -0.185
       }
     },
-    "MK_KRIVA_PALANKA": {
-      "name": "Kriva Palanka",
-      "country": "MK",
+    "RS_LOZNICA": {
+      "name": "Loznica Drina",
+      "country": "RS",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.49,
-        "within_1c": 87.1,
+        "mae": 0.548,
+        "within_1c": 90.1,
         "within_2c": 98.6,
-        "ridge_intercept": 0.252
+        "ridge_intercept": 0.708
       },
       "t_max_eval": {
-        "mae": 0.607,
-        "within_1c": 81.6,
-        "within_2c": 97.8,
-        "ridge_intercept": 1.735
+        "mae": 0.721,
+        "within_1c": 75.1,
+        "within_2c": 94.8,
+        "ridge_intercept": 0.44
       }
     },
-    "MK_DELCEVO": {
-      "name": "Delcevo Pijanec",
-      "country": "MK",
+    "RS_SABAC": {
+      "name": "Sabac Sava",
+      "country": "RS",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.469,
-        "within_1c": 94.5,
-        "within_2c": 98.6,
-        "ridge_intercept": -0.454
-      },
-      "t_max_eval": {
-        "mae": 0.542,
-        "within_1c": 84.1,
-        "within_2c": 98.9,
-        "ridge_intercept": 0.203
-      }
-    },
-    "MK_VINICA": {
-      "name": "Vinica",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.345,
-        "within_1c": 98.4,
+        "mae": 0.293,
+        "within_1c": 95.3,
         "within_2c": 100.0,
-        "ridge_intercept": 0.068
+        "ridge_intercept": 0.229
+      },
+      "t_max_eval": {
+        "mae": 0.422,
+        "within_1c": 91.2,
+        "within_2c": 99.5,
+        "ridge_intercept": 0.171
+      }
+    },
+    "RS_VALJEVO": {
+      "name": "Valjevo Kolubara",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.474,
+        "within_1c": 88.8,
+        "within_2c": 99.7,
+        "ridge_intercept": -0.553
+      },
+      "t_max_eval": {
+        "mae": 0.614,
+        "within_1c": 83.0,
+        "within_2c": 97.0,
+        "ridge_intercept": -0.331
+      }
+    },
+    "RS_CACAK": {
+      "name": "Cacak Western Morava",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.464,
+        "within_1c": 91.5,
+        "within_2c": 98.9,
+        "ridge_intercept": 0.03
+      },
+      "t_max_eval": {
+        "mae": 0.613,
+        "within_1c": 83.3,
+        "within_2c": 96.7,
+        "ridge_intercept": 0.158
+      }
+    },
+    "RS_KRALJEVO": {
+      "name": "Kraljevo",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.607,
+        "within_1c": 84.7,
+        "within_2c": 99.5,
+        "ridge_intercept": 0.372
+      },
+      "t_max_eval": {
+        "mae": 0.642,
+        "within_1c": 78.1,
+        "within_2c": 96.7,
+        "ridge_intercept": 0.514
+      }
+    },
+    "RS_KRUSEVAC": {
+      "name": "Krusevac",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.456,
+        "within_1c": 92.6,
+        "within_2c": 98.9,
+        "ridge_intercept": -0.156
+      },
+      "t_max_eval": {
+        "mae": 0.546,
+        "within_1c": 84.9,
+        "within_2c": 98.4,
+        "ridge_intercept": -0.459
+      }
+    },
+    "RS_PROKUPLJE": {
+      "name": "Prokuplje Toplica",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.418,
+        "within_1c": 92.9,
+        "within_2c": 98.9,
+        "ridge_intercept": -0.306
+      },
+      "t_max_eval": {
+        "mae": 0.543,
+        "within_1c": 89.6,
+        "within_2c": 98.6,
+        "ridge_intercept": 0.081
+      }
+    },
+    "RS_KURSUMLIJA": {
+      "name": "Kursumlija",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.418,
+        "within_1c": 90.7,
+        "within_2c": 99.2,
+        "ridge_intercept": -0.527
+      },
+      "t_max_eval": {
+        "mae": 0.725,
+        "within_1c": 77.0,
+        "within_2c": 95.6,
+        "ridge_intercept": 0.005
+      }
+    },
+    "RS_LESKOVAC": {
+      "name": "Leskovac",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.511,
+        "within_1c": 91.0,
+        "within_2c": 99.2,
+        "ridge_intercept": 0.232
+      },
+      "t_max_eval": {
+        "mae": 0.553,
+        "within_1c": 87.4,
+        "within_2c": 98.6,
+        "ridge_intercept": -0.2
+      }
+    },
+    "RS_LEBANE": {
+      "name": "Lebane",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.441,
+        "within_1c": 94.0,
+        "within_2c": 98.6,
+        "ridge_intercept": -0.147
+      },
+      "t_max_eval": {
+        "mae": 0.512,
+        "within_1c": 90.1,
+        "within_2c": 98.1,
+        "ridge_intercept": 0.21
+      }
+    },
+    "RS_SURDULICA": {
+      "name": "Surdulica",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.176,
+        "within_1c": 97.5,
+        "within_2c": 98.6,
+        "ridge_intercept": -0.777
+      },
+      "t_max_eval": {
+        "mae": 0.107,
+        "within_1c": 99.7,
+        "within_2c": 100.0,
+        "ridge_intercept": -0.927
+      }
+    },
+    "RS_VLADICIN_HAN": {
+      "name": "Vladicin Han",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.257,
+        "within_1c": 96.7,
+        "within_2c": 98.6,
+        "ridge_intercept": 1.28
+      },
+      "t_max_eval": {
+        "mae": 0.081,
+        "within_1c": 99.7,
+        "within_2c": 100.0,
+        "ridge_intercept": 1.08
+      }
+    },
+    "RS_VRANJE": {
+      "name": "Vranje South",
+      "country": "RS",
+      "elevation_m": 0,
+      "t_mean_eval": {
+        "mae": 0.425,
+        "within_1c": 95.6,
+        "within_2c": 99.5,
+        "ridge_intercept": -0.174
       },
       "t_max_eval": {
         "mae": 0.421,
-        "within_1c": 94.2,
-        "within_2c": 98.9,
-        "ridge_intercept": -0.282
-      }
-    },
-    "MK_RESEN": {
-      "name": "Resen Prespa",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.251,
-        "within_1c": 97.8,
-        "within_2c": 99.7,
-        "ridge_intercept": -0.9
-      },
-      "t_max_eval": {
-        "mae": 0.285,
-        "within_1c": 99.2,
-        "within_2c": 99.7,
-        "ridge_intercept": -0.281
-      }
-    },
-    "MK_DEBAR": {
-      "name": "Debar Radika",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.57,
-        "within_1c": 88.2,
-        "within_2c": 98.9,
-        "ridge_intercept": -0.56
-      },
-      "t_max_eval": {
-        "mae": 0.862,
-        "within_1c": 63.8,
-        "within_2c": 93.4,
-        "ridge_intercept": -1.384
-      }
-    },
-    "MK_KRUSEVO": {
-      "name": "Krusevo Summit",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.436,
-        "within_1c": 96.2,
-        "within_2c": 99.5,
-        "ridge_intercept": -2.739
-      },
-      "t_max_eval": {
-        "mae": 0.551,
-        "within_1c": 85.2,
-        "within_2c": 98.4,
-        "ridge_intercept": -2.21
-      }
-    },
-    "MK_POPOVA_SAPKA": {
-      "name": "Popova Sapka Peak",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.684,
-        "within_1c": 85.5,
-        "within_2c": 96.2,
-        "ridge_intercept": 0.522
-      },
-      "t_max_eval": {
-        "mae": 0.762,
-        "within_1c": 74.2,
-        "within_2c": 94.2,
-        "ridge_intercept": -0.893
-      }
-    },
-    "MK_MAVROVO": {
-      "name": "Mavrovo Lake",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.266,
-        "within_1c": 97.0,
+        "within_1c": 91.8,
         "within_2c": 99.2,
-        "ridge_intercept": 0.318
-      },
-      "t_max_eval": {
-        "mae": 0.166,
-        "within_1c": 99.5,
-        "within_2c": 99.5,
-        "ridge_intercept": 1.219
+        "ridge_intercept": -0.153
       }
     },
-    "MK_STRAZA": {
-      "name": "Straza Pass",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.22,
-        "within_1c": 98.1,
-        "within_2c": 99.5,
-        "ridge_intercept": -1.447
-      },
-      "t_max_eval": {
-        "mae": 0.151,
-        "within_1c": 99.5,
-        "within_2c": 99.7,
-        "ridge_intercept": -1.504
-      }
-    },
-    "MK_PLETVAR": {
-      "name": "Pletvar Pass",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.368,
-        "within_1c": 97.0,
-        "within_2c": 99.7,
-        "ridge_intercept": -0.13
-      },
-      "t_max_eval": {
-        "mae": 0.393,
-        "within_1c": 94.0,
-        "within_2c": 99.7,
-        "ridge_intercept": 0.175
-      }
-    },
-    "MK_BUKOVO": {
-      "name": "Bukovo Pass",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.33,
-        "within_1c": 97.0,
-        "within_2c": 98.9,
-        "ridge_intercept": 0.692
-      },
-      "t_max_eval": {
-        "mae": 0.357,
-        "within_1c": 95.9,
-        "within_2c": 99.5,
-        "ridge_intercept": 0.834
-      }
-    },
-    "MK_KOZUF": {
-      "name": "Kozuf Mountain",
-      "country": "MK",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.711,
-        "within_1c": 83.6,
-        "within_2c": 96.4,
-        "ridge_intercept": -5.845
-      },
-      "t_max_eval": {
-        "mae": 0.835,
-        "within_1c": 72.3,
-        "within_2c": 92.1,
-        "ridge_intercept": -4.855
-      }
-    },
-    "RS_BG_VRACAR": {
-      "name": "Belgrade Vracar Obs",
+    "RS_BUJANOVAC": {
+      "name": "Bujanovac Valley",
       "country": "RS",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.36,
-        "within_1c": 97.3,
+        "mae": 0.41,
+        "within_1c": 95.3,
         "within_2c": 99.5,
-        "ridge_intercept": 0.076
+        "ridge_intercept": 0.683
       },
       "t_max_eval": {
-        "mae": 0.405,
-        "within_1c": 94.2,
-        "within_2c": 99.2,
-        "ridge_intercept": 0.368
+        "mae": 0.391,
+        "within_1c": 91.8,
+        "within_2c": 99.5,
+        "ridge_intercept": 0.348
       }
     },
-    "RS_BG_SURCIN": {
-      "name": "Belgrade Airport",
+    "RS_PRESEVO": {
+      "name": "Presevo Pass Border",
       "country": "RS",
       "elevation_m": 0,
       "t_mean_eval": {
-        "mae": 0.255,
-        "within_1c": 98.6,
-        "within_2c": 100.0,
-        "ridge_intercept": 0.126
+        "mae": 0.398,
+        "within_1c": 93.4,
+        "within_2c": 98.9,
+        "ridge_intercept": -0.237
       },
       "t_max_eval": {
-        "mae": 0.374,
+        "mae": 0.386,
         "within_1c": 95.3,
         "within_2c": 100.0,
-        "ridge_intercept": -0.147
-      }
-    },
-    "RS_BG_KOSUTNJAK": {
-      "name": "Belgrade Kosutnjak",
-      "country": "RS",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.321,
-        "within_1c": 97.0,
-        "within_2c": 99.5,
-        "ridge_intercept": -0.007
-      },
-      "t_max_eval": {
-        "mae": 0.362,
-        "within_1c": 94.8,
-        "within_2c": 98.9,
-        "ridge_intercept": -0.319
-      }
-    },
-    "RS_NOVI_SAD": {
-      "name": "Novi Sad Rimski Sancevi",
-      "country": "RS",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.828,
-        "within_1c": 70.7,
-        "within_2c": 92.3,
-        "ridge_intercept": -0.226
-      },
-      "t_max_eval": {
-        "mae": 0.964,
-        "within_1c": 61.1,
-        "within_2c": 87.7,
-        "ridge_intercept": 1.435
-      }
-    },
-    "RS_NIS": {
-      "name": "Nis Fortress",
-      "country": "RS",
-      "elevation_m": 0,
-      "t_mean_eval": {
-        "mae": 0.877,
-        "within_1c": 62.7,
-        "within_2c": 93.7,
-        "ridge_intercept": -1.461
-      },
-      "t_max_eval": {
-        "mae": 1.138,
-        "within_1c": 56.4,
-        "within_2c": 84.1,
-        "ridge_intercept": -0.808
+        "ridge_intercept": -1.181
       }
     }
   }
